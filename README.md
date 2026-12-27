@@ -10,7 +10,10 @@
 ██║  ██║██║  ██║   ██║   ╚██████╔╝██║     ██║  ██║███████╗██║   ██║        ██║   ██║╚██████╗██║  ██║
 ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝╚═╝   ╚═╝        ╚═╝   ╚═╝ ╚═════╝╚═╝  ╚═╝
 ```
-![Image description](https://github.com/ratopalyptica/Ratopalyptica/blob/main/rat%20dance.gif)
+<p align="center">
+  <img src="https://github.com/ratopalyptica/Ratopalyptica/blob/main/rat%20dance.gif" width="300">
+</p>
+
 ### 🧠 About me
 
 - 🖥️ I write code. Sometimes it even works.
